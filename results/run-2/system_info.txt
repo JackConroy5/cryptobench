@@ -1,0 +1,8 @@
+CPU model: AMD Ryzen 7 5700X3D 8-Core Processor
+Architecture: x86_64
+Cores (logical CPUs): 4
+Memory: 7.8 GiB
+Operating system: Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39
+Python: 3.14.10
+pyca/cryptography: 51.0.1
+OpenSSL: OpenSSL 4.1.1 1 Dec 2026
